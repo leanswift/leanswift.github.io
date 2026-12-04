@@ -11,9 +11,7 @@
 
 ## **Compatibility Fixes**
 
-- Fixed new product status issue for multiple website.
-
-- Fixed product price float issue.
+- All identified compatibility issues have been resolved, and the necessary fixes have been successfully implemented.
 
 # 25.2.0
 
