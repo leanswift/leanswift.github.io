@@ -2,6 +2,19 @@
 
 # eCommerce - Net Change Report 
 
+# 26.1.0
+
+## Highlight
+
+- eConnect module is now supports Magento community v2.4.9 with PHP v8.5 compatibility.
+
+
+## **Compatibility Fixes**
+
+- Fixed new product status issue for multiple website.
+
+- Fixed product price float issue.
+
 # 25.2.0
 
 ## Highlight
