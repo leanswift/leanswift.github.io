@@ -14,9 +14,7 @@
 
 | **Environment**     | **Version** |
 |---------------------|-------------|
-| Magento Commerce    | 2.4.6       |
 | Magento Community   | 2.4.9       |
-| eConnect Commerce   | 23.2.0      |
 | eConnect Community  | 26.1.0      |
 | PHP                 | 8.5       |
 | eConnect Base       | 6.5.0       |
