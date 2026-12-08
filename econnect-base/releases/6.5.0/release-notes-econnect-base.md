@@ -1,4 +1,4 @@
-# **eConnectBase 6.4.2**
+# **eConnectBase 6.5.0**
 
 # Table of contents
 
@@ -13,8 +13,8 @@
 
 | **Software Name** | **Version** |
 | --- | --- |
-| Magento version | 2.4.8-p3 |
-| PHP version | 8.3 |
+| Magento version | 2.4.9 |
+| PHP version | 8.5 |
 
 # **Overview**
 
@@ -34,15 +34,15 @@
 
 # **Highlight**
 
-- eConnect-base module is now compatible with Magento v2.4.8-p3 and PHP v8.3
+- eConnect-base module is now compatible with Magento v2.4.9 and PHP v8.5
 
 # **Compatibility Fixes**
 
-- Fixed compatibility issue for Amqp Queue module
+- All identified compatibility issues have been resolved, and the necessary fixes have been successfully implemented.
 
 # **Point of Contact**
 
 - [prabhu.mano@leanswift.com](mailto:prabhu.mano@leanswift.com)
-- [deepthi.tadikamalla@leanswift.com](mailto:deepthi.tadikamalla@leanswift.com)
+- [vaithiyanathan.paramasivam@wipro.com](mailto:vaithiyanathan.paramasivam@wipro.com)
 - [pradeep.shinde2@wipro.com](mailto:pradeep.shinde2@wipro.com)
 - [saurabh.gupta77@wipro.com](mailto:saurabh.gupta77@wipro.com)
