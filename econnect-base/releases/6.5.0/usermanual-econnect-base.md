@@ -1,4 +1,4 @@
-#  User Manual - eConnect for M3 - v6.4.2
+#  User Manual - eConnect for M3 - v6.5.0
 
 # Table of contents
 
