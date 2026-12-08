@@ -1,5 +1,11 @@
 ![eConnect for Infor M3](../../../../images/banner-econnect-m3.jpg)
 
+# Version 4.3.2
+
+- ## [User Manual](4.3.2/usermanual-idm.md)
+
+- ## [Release Notes](4.3.2/release-notes-idm.md)
+
 # Version 4.2.0
 
 - ## [User Manual](4.2.0/usermanual-idm.md)
