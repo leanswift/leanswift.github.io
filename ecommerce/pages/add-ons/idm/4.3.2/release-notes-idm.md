@@ -71,7 +71,7 @@ scheduled as well as real-time access to IDM.
 
 # **Highlight**
 
-- IDM is made compatible to latest version of eConnect-Base 6.5.0 & eConnect v26.1.0 which works on Magento v2.4.9 with PHP 8.5
+- IDM is made compatible to latest version of eConnect-Base 6.5.0 & eConnect v26.1.0 which works on Magento Community v2.4.9 with PHP 8.5
 
 # **Point of Contact**
 
